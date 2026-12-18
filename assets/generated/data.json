@@ -145,7 +145,7 @@
    "lang": "Python",
    "color": "#3572A5",
    "stars": 86,
-   "forks": 26
+   "forks": 27
   },
   "llama2_vietnamese": {
    "desc": "A fine-tuned Large Language Model (LLM) for the Vietnamese language based on the Llama 2 model.",
