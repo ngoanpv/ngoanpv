@@ -92,10 +92,10 @@
   }
  ],
  "stats": {
-  "stars": 269,
+  "stars": 271,
   "followers": 91,
   "repos": 80,
-  "contributions": 2742,
+  "contributions": 2732,
   "languages": [
    [
     "Python",
@@ -134,7 +134,7 @@
    "desc": "Open-source, voice-first AI mock interviewer. Upload your CV + a job description, practice out loud with an adaptive multilingual interviewer, get scored and coached on your weak areas. LiveKit · LangGraph · Next.js ",
    "lang": "Python",
    "color": "#3572A5",
-   "stars": 90,
+   "stars": 91,
    "forks": 29
   },
   "llama2_vietnamese": {
